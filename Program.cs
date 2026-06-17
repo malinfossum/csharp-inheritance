@@ -10,6 +10,7 @@ void Run()
         Console.WriteLine("=== csharp-inheritance ===");
         Console.WriteLine();
         Console.WriteLine("1 - Shape System");
+        Console.WriteLine("2 - Abax Recruitment");
         Console.WriteLine("0 - Exit");
         Console.WriteLine();
         Console.Write("Choose: ");
@@ -20,6 +21,7 @@ void Run()
         switch (input)
         {
             case "1": new ShapeSystem().Run(); break;
+            case "2": new AbaxRecruitment().Run(); break;
             case "0": return;
             default:
                 Console.WriteLine("Invalid input.");
